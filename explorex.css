@@ -1,4 +1,4 @@
-/* ExploreX - style.css */
+
 
 * {
   margin: 0;
@@ -16,7 +16,7 @@ a {
   text-decoration: none;
 }
 
-/* ---------- navbar ---------- */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -58,7 +58,6 @@ a {
   transform: translateY(-3px);
 }
 
-/* ---------- hero ---------- */
 .hero {
   display: flex;
   justify-content: space-between;
@@ -151,7 +150,7 @@ a {
   }
 }
 
-/* ---------- sections ---------- */
+
 .section {
   padding: 70px 8%;
   text-align: center;
@@ -166,7 +165,7 @@ a {
   margin-bottom: 40px;
 }
 
-/* ---------- destination cards ---------- */
+
 .destinations {
   display: flex;
   justify-content: center;
@@ -201,7 +200,7 @@ a {
   border-color: #ff7b36;
 }
 
-/* label on the card using ::before */
+
 .card::before {
   content: "★ " attr(data-label);
   position: absolute;
@@ -268,7 +267,7 @@ a {
   background: #ff7b36;
 }
 
-/* ---------- features ---------- */
+
 .features {
   display: flex;
   justify-content: center;
@@ -306,7 +305,6 @@ a {
   margin-bottom: 8px;
 }
 
-/* ---------- offer banner ---------- */
 .offer-wrapper {
   padding: 40px 8%;
 }
@@ -336,7 +334,7 @@ a {
   margin-bottom: 25px;
 }
 
-/* decorative circles */
+
 .offer::before {
   content: "";
   position: absolute;
@@ -376,7 +374,7 @@ a {
   transform: scale(1.1);
 }
 
-/* ---------- newsletter ---------- */
+
 .newsletter {
   padding: 70px 8%;
   text-align: center;
@@ -425,7 +423,7 @@ a {
   background: #e45e1d;
 }
 
-/* ---------- footer ---------- */
+
 .footer {
   background: #172c45;
   color: white;
@@ -462,7 +460,7 @@ a {
   font-size: 14px;
 }
 
-/* ---------- tablet and mobile ---------- */
+
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
@@ -512,7 +510,7 @@ a {
   }
 }
 
-/* ---------- small mobile ---------- */
+
 @media (max-width: 480px) {
   .hero h1 {
     font-size: 30px;
